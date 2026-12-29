@@ -221,6 +221,12 @@ ul.task-list input[type="checkbox"] {
       margin: 0 auto 0.5rem;
     }
   }
+
+  // Paper thumbnails at half width as well
+  .publications ol.bibliography li .abbr figure {
+    width: 50%;
+    margin-bottom: 0;
+  }
 }
 
 .profile.float-left {
