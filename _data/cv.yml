@@ -143,6 +143,9 @@
 - title: Invited Seminars
   type: time_table
   contents:
+    - year: 2026
+      items:
+        - "Addressing Vacuum Ambiguities in Cosmological Gravitational Dark Matter Production — International Institute of Physics, Natal, Brazil, online (14/08/2026)"
     - year: 2025
       items:
         - "Analogue expanding universes in BECs: Towards the observation of entangled pairs — University of Sheffield, UK (18/03/2025)"
@@ -158,6 +161,11 @@
 - title: Oral Contributions to Conferences
   type: time_table
   contents:
+    - year: 2026
+      items:
+        - "Ambiguities and uncertainties in gravitational dark matter production — COSMO-26, Leiden, Netherlands (08/2026)"
+        - "Towards tackling the inherent uncertainties of gravitational dark matter production — N-PACT 2026 Meeting, Stavanger, Norway (06/2026)"
+        - "Gravitational dark matter production, its uncertainties, and its interplay with freeze-in — IDM 2026, Zaragoza, Spain (06/2026)"
     - year: 2025
       items:
         - "From Analogue Spacetimes to Relativistic Quantum Information — When Quantum Field Theory Meets Quantum Information, Madrid, Spain (12/2025)"
@@ -231,9 +239,9 @@
   contents:
     - title: Master's Theses
       items:
-        - "2025-2027 — Edvard Aasen (ongoing), University of Oslo. Thesis: 'Cosmological gravitational particle production of dark matter'"
-        - "2025-2027 — Sander Svartbekk Sandvik (ongoing), University of Oslo. Thesis: Gravitational Particle Production during Inflation"
-        - "2025-2026 — Elena Sánchez Barrero (ongoing), Complutense University of Madrid. Thesis: 'Perturbative and Non-Perturbative Approaches to Dark Matter Production During Inflation' (co-supervised with Profs. Cembranos and Garay)" 
+        - "2026-2027 — Edvard Aasen (ongoing), University of Oslo. Thesis: 'Cosmological gravitational particle production of dark matter'"
+        - "2026-2027 — Sander Svartbekk Sandvik (ongoing), University of Oslo. Thesis: 'Gravitational Particle Production during Inflation'"
+        - "2025-2026 — Elena Sánchez Barrero, Complutense University of Madrid. Thesis: 'Perturbative and Non-Perturbative Approaches to Dark Matter Production During Inflation' (co-supervised with Profs. Cembranos and Garay)" 
         - "2024–2025 — Guillermo Gutiérrez Baquero, Complutense University of Madrid. Thesis: 'Gravitational particle production in cosmological scenarios' (co-supervised with Profs. Cembranos and Garay)"
         - "2023–2024 — Javier Ortega del Río, Complutense University of Madrid. Thesis: 'Gravitational production of dark matter' (co-supervised with Profs. Cembranos and Garay)"
     - title: Bachelor's Theses

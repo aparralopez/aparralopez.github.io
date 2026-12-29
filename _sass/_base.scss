@@ -198,7 +198,6 @@ ul.task-list input[type="checkbox"] {
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;
-    font-family: monospace;
 
     p {
       display: inline-block;
@@ -209,6 +208,19 @@ ul.task-list input[type="checkbox"] {
 
 .profile.float-right {
   margin-left: 1rem;
+}
+
+// Phones: photo at half width and centred, so the text starts on the first screen
+@media (max-width: 575.98px) {
+  .profile.float-right {
+    margin-left: 0;
+    text-align: center;
+
+    figure {
+      width: 50%;
+      margin: 0 auto 0.5rem;
+    }
+  }
 }
 
 .profile.float-left {
